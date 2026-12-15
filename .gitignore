@@ -4,3 +4,7 @@ __pycache__/
 .Rhistory
 .RData
 renv/library/
+
+# JSUT worked example outputs (regenerated locally)
+results/jsut_example/
+results/vv_audit_classified.tsv
